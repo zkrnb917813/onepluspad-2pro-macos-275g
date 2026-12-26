@@ -1,0 +1,29 @@
+OnePlus Pad 2 Pro macOS custom partition notes
+================================================
+
+This repository is an adaptation of the following original work:
+
+  yzddmr6/onepluspad-2pro-macos
+  https://github.com/yzddmr6/onepluspad-2pro-macos
+  Version: 0.16.0 (commit 99d7077)
+  Author: yzddmr6
+  License: BSD-2-Clause-Patent
+
+The original author is yzddmr6. All the macOS porting work itself --
+the XNU kernel patches, the TurnipMetal graphics driver, the driver
+stack, the build and install tooling, and the documentation -- is the
+work of yzddmr6, not of this repository.
+
+This repository only adds:
+
+  - a record of the custom partition split used on a 512 GB OnePlus
+    Pad 2 Pro (Android 275 GiB + macOS 184 GiB), and
+  - matching build/install parameters (--android-gib 275).
+
+The upstream project's acknowledgements are preserved in its README:
+UniXNU, Leo Zhang's UniXNU-xiaomipad8pro, Droid-VM, Mesa (Turnip),
+Shad0w23333's Adreno830, Snapintosh, SunUEFI, and the many SM8750
+community ports.
+
+No Apple files, macOS system files, or upstream build artifacts are
+included in this repository.
